@@ -9,6 +9,7 @@ If your program periodically prints values to stdout here is a bash one-liner to
 ## memory usage shell script
 
 ```sh
+#!/bin/bash
 while true; do 
 wget -O /dev/null -q http://plotti.co/YOUR_HASH?d=`free -m | xargs | awk '{ print $16 / $8 * 100 };'`\%mem
 sleep 5
